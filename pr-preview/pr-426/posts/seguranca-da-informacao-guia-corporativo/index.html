@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Segurança da Informação: Guia Corporativo com 7 Dicas Essenciais da LibreCode</title>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="keywords" content="software livre, cooperativa tecnologia, nuvem privada, ERP, CRM, automação de marketing, hospedagem Brasil, LGPD, soberania digital, suporte em português">
+  <meta name="description" content="Descubra 7 dicas essenciais para garantir a segurança da informação na sua organização e proteger dados e outros ativos valiosos.">
+  <meta name="author" content="LibreCode Cooperativa">
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical" href="https://librecode.coop/posts/seguranca-da-informacao-guia-corporativo/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://librecode.coop/posts/seguranca-da-informacao-guia-corporativo/">
+  <meta property="og:site_name" content="LibreCode">
+  <meta property="og:title" content="Segurança da Informação: Guia Corporativo com 7 Dicas Essenciais da LibreCode">
+  <meta property="og:description" content="Descubra 7 dicas essenciais para garantir a segurança da informação na sua organização e proteger dados e outros ativos valiosos.">
+      <meta property="og:image" content="https://librecode.coop/assets/images/posts/seguranca-da-informacao-guia-corporativo/seguranca-da-informacao-ameacas-phishing-e-mail.webp"/>
+    <meta property="og:image:alt" content="Alerta de ameaça em um ícone de e-mail vermelho sobre uma interface digital escura"/>
+  
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Segurança da Informação: Guia Corporativo com 7 Dicas Essenciais da LibreCode">
+  <meta name="twitter:description" content="Descubra 7 dicas essenciais para garantir a segurança da informação na sua organização e proteger dados e outros ativos valiosos.">
+      <meta name="twitter:image" content="https://librecode.coop/assets/images/posts/seguranca-da-informacao-guia-corporativo/seguranca-da-informacao-ameacas-phishing-e-mail.webp">
+    <meta name="twitter:image:alt" content="Alerta de ameaça em um ícone de e-mail vermelho sobre uma interface digital escura">
+  
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "LibreCode",
+    "legalName": "LibreCode Cooperativa de Tecnologia",
+    "url": "https://librecode.coop",
+    "logo": "/assets/images/logo/librecode.png",
+    "description": "Cooperativa de tecnologia da informação especializada em desenvolvimento de soluções com licença livre",
+    "foundingDate": "2018",
+    "address": { "@type": "PostalAddress", "addressCountry": "BR" },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer support",
+      "availableLanguage": ["Portuguese", "English"]
+    },
+    "sameAs": [
+      "https://github.com/librecodecoop",
+      "https://www.linkedin.com/company/librecode/",
+      "https://t.me/LibreCodeCoop",
+      "https://www.instagram.com/librecodecoop/",
+      "https://www.facebook.com/librecodecoop/"
+    ],
+    "serviceType": [
+      "Software Development", "Cloud Hosting", "IT Consulting",
+      "Digital Signature Solutions", "CRM Solutions", "Marketing Automation"
+    ]
+  }
+  </script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Segurança da Informação: Guia Corporativo com 7 Dicas Essenciais da LibreCode","description":"Descubra 7 dicas essenciais para garantir a segurança da informação na sua organização e proteger dados e outros ativos valiosos.","datePublished":"2026-12-14","inLanguage":"pt-BR","mainEntityOfPage":"https://librecode.coop/posts/seguranca-da-informacao-guia-corporativo/","author":{"@type":"Organization","name":"LibreCode"},"publisher":{"@type":"Organization","name":"LibreCode","url":"https://librecode.coop","logo":"https://librecode.coop/assets/images/logo/librecode.png"},"image":{"@type":"ImageObject","contentUrl":"https://librecode.coop/assets/images/posts/seguranca-da-informacao-guia-corporativo/seguranca-da-informacao-ameacas-phishing-e-mail.webp","url":"https://librecode.coop/assets/images/posts/seguranca-da-informacao-guia-corporativo/seguranca-da-informacao-ameacas-phishing-e-mail.webp","name":"Segurança da informação: ameaças de phishing por e-mail","caption":"Alerta de ameaça em um ícone de e-mail vermelho sobre uma interface digital escura","description":"Um ícone de envelope vermelho iluminado representa uma ameaça de phishing por e-mail em meio a dados e alertas de segurança em uma interface digital."}}</script>
+
+  <!-- Favicons -->
+  <link href="/site-preview/pr-preview/pr-426/assets/images/favico.png" rel="icon">
+  <link href="/site-preview/pr-preview/pr-426/assets/images/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&family=Open+Sans:wght@300;400;700&family=Montserrat:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Libraries CSS Files -->
+  <link href="/site-preview/pr-preview/pr-426/assets/lib/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var storageKey = 'lc-theme';
+      var storedTheme;
+
+      try { storedTheme = localStorage.getItem(storageKey); } catch (error) {}
+
+      function applyTheme(theme) {
+        root.setAttribute('data-theme', theme);
+        var toggles = document.querySelectorAll('[data-theme-toggle]');
+        for (var index = 0; index < toggles.length; index++) {
+          toggles[index].setAttribute('aria-pressed', theme === 'light' ? 'true' : 'false');
+        }
+      }
+
+      applyTheme(storedTheme === 'light' ? 'light' : 'dark');
+
+      document.addEventListener('DOMContentLoaded', function () {
+        applyTheme(root.getAttribute('data-theme'));
+      });
+
+      document.addEventListener('click', function (event) {
+        if (!event.target || !event.target.closest || !event.target.closest('[data-theme-toggle]')) {
+          return;
+        }
+        var theme = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+        applyTheme(theme);
+        try { localStorage.setItem(storageKey, theme); } catch (error) {}
+      });
+    })();
+  </script>
+
+  <!-- Main Stylesheet File -->
+  <link rel="stylesheet" href="/site-preview/pr-preview/pr-426/assets/build/css/main.css?id=6022eaa94ef29f5740b8652fd4307d4f">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+  <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+  <script>
+    var _mtm = window._mtm = window._mtm || [];
+    _mtm.push({'mtm.startTime': (new Date().getTime()), 'event': 'mtm.Start'});
+    (function() {
+      var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+      g.async=true;
+      g.src='https://matomo.librecode.coop/js/container_Ux1Y5m98_dev_08f02616a270a3d80b35beb7.js';
+      s.parentNode.insertBefore(g,s);
+    })();
+  </script>
+
+</head>
+
+<body>
+    <a href="#main" class="lc-skip">Pular para o conteúdo</a>
+    <div class="lc-progress" aria-hidden="true"></div>
+    <header id="header" class="fixed-top">
+    <div class="container">
+        <div class="logo">
+            <a href="/site-preview/pr-preview/pr-426/" class="scrollto" aria-label="LibreCode — página inicial">
+                <img src="/site-preview/pr-preview/pr-426/assets/images/logo/librecode.png" alt="LibreCode" class="img-fluid">
+            </a>
+        </div>
+        <div class="lc-header__actions">
+            <nav class="main-nav d-none d-lg-block" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="/site-preview/pr-preview/pr-426/#about">Quem somos</a></li>
+                    <li><a href="/site-preview/pr-preview/pr-426/#why-us">Soluções</a></li>
+                    <li><a href="/site-preview/pr-preview/pr-426/#clients">Clientes</a></li>
+                    <li><a href="/site-preview/pr-preview/pr-426/#apoie">Apoie</a></li>
+                    <li><a href="/site-preview/pr-preview/pr-426/#contact">Contato</a></li>
+                    <li><a href="/site-preview/pr-preview/pr-426/posts">Blog</a></li>
+                    <li><a href="/site-preview/pr-preview/pr-426/jobs">Coopere Conosco</a></li>
+                </ul>
+            </nav>
+            <button type="button" class="lc-theme-toggle" data-theme-toggle aria-pressed="false" title="Alternar tema" aria-label="Alternar entre tema claro e escuro">
+                <i class="fa fa-sun-o" aria-hidden="true"></i>
+                <i class="fa fa-moon-o" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
+</header>
+    
+
+<section class="lc-pagehero lc-pagehero--article">
+    <div class="lc-pagehero__inner">
+        <p class="lc-eyebrow lc-hero__eyebrow" data-reveal="up">
+            <a href="/site-preview/pr-preview/pr-426/posts">← Blog</a>
+        </p>
+
+        <h1 class="lc-article__title" data-hero-title>
+            <span class="lc-line"><span>Segurança da Informação: Guia Corporativo com 7 Dicas Essenciais da LibreCode</span></span>
+        </h1>
+
+        <div class="lc-article__meta" data-reveal="up">
+                            <img class="lc-article__avatar" src="/site-preview/pr-preview/pr-426/assets/images/logo/librecode_author.jpg" alt="" loading="lazy">
+                        <span class="lc-article__author">LibreCode</span>
+            <span class="lc-article__sep" aria-hidden="true">·</span>
+            <time datetime="2026-12-14">14 de dezembro de 2026</time>
+                            <span class="lc-article__sep" aria-hidden="true">·</span>
+                <span>9 min de leitura</span>
+                    </div>
+    </div>
+</section>
+
+<main id="main">
+    <article class="lc-article lc-section--paper">
+        <div class="lc-article__banner" data-reveal="up">
+            <img src="/site-preview/pr-preview/pr-426/assets/images/posts/seguranca-da-informacao-guia-corporativo/seguranca-da-informacao-ameacas-phishing-e-mail.webp" alt="Alerta de ameaça em um ícone de e-mail vermelho sobre uma interface digital escura"  title="Segurança da informação: ameaças de phishing por e-mail"  loading="lazy">
+        </div>
+
+        <div class="lc-article__body" data-reveal="up">
+            <p>A proteção dos seus dados nunca foi tão crucial! Descubra 7 dicas essenciais para garantir a segurança da informação na sua organização e proteger ativos valiosos.</p>
+
+<p>A informação tornou-se o ativo mais valioso da economia moderna, e a <strong>segurança da informação</strong> deve ser tratada como prioridade máxima na governança corporativa. Para além de senhas fortes, é necessário um parceiro estratégico como a <a href="https://librecode.coop/">LibreCode</a>, uma cooperativa digital de especialistas em desenvolvimento de software livre, para implementar uma proteção robusta e soberana.</p>
+
+<h2>O que é segurança da informação?</h2>
+
+<p>A <strong>segurança da informação</strong> é um conjunto amplo de práticas, medidas e políticas que visam proteger dados e informações de uma organização ou indivíduo contra acessos não autorizados, modificações indevidas, vazamentos e destruição. Em um mundo onde a informação é um ativo estratégico, garantir a sua segurança é essencial para manter a integridade, confidencialidade e disponibilidade dos dados. Isso envolve a aplicação coordenada de políticas, procedimentos e tecnologias para prevenir e mitigar riscos e ameaças cada vez mais sofisticadas.</p>
+
+<h3>Os pilares fundamentais: a tríade CIA</h3>
+
+<p>Os princípios fundamentais da segurança da informação são conhecidos mundialmente como a tríade CIA:</p>
+
+<ul>
+<li><strong>Confidencialidade:</strong> assegura que a informação seja acessada apenas por pessoas autorizadas.</li>
+<li><strong>Integridade:</strong> garante que os dados não sejam alterados ou corrompidos de maneira não autorizada.</li>
+<li><strong>Disponibilidade:</strong> assegura que a informação esteja acessível quando necessária para as operações do negócio.</li>
+</ul>
+
+<p>Esses princípios são a base para a criação de uma política de segurança robusta e eficaz. No entanto, a segurança da informação vai além das medidas puramente tecnológicas; ela também envolve a conscientização e o treinamento contínuo dos usuários. Todos os membros de uma organização precisam estar cientes das melhores práticas, incluindo o uso de senhas fortes, a identificação de tentativas de phishing e a adoção de comportamentos seguros na internet.</p>
+
+<h2>A importância estratégica da segurança da informação nos dias atuais</h2>
+
+<p>No cenário atual, a <strong>segurança da informação</strong> deixou de ser um problema apenas do departamento de TI para se tornar uma prioridade para diretores e gestores de todos os portes e setores, incluindo Pequenas e Médias Empresas (PMEs), cooperativas e órgãos governamentais. Vazamentos de dados podem resultar em prejuízos financeiros catastróficos, danos irreparáveis à reputação e perda de confiança de clientes e associados.</p>
+
+<p>Além disso, é necessário cumprir regulamentações rigorosas de proteção de dados, como a LGPD no Brasil, que impõe penalidades severas para o descumprimento. As ameaças cibernéticas estão em constante evolução, tornando-se cada vez mais sofisticadas e difíceis de detectar. Portanto, é fundamental que as organizações estejam sempre um passo à frente, investindo em tecnologias de segurança e mantendo uma cultura de conscientização rigorosa.</p>
+
+<h2>7 dicas essenciais para garantir a segurança da informação corporativa</h2>
+
+<h3>Dica 1: use senhas fortes, únicas e gerenciadas</h3>
+
+<p>Uma das maneiras mais eficazes de proteger suas informações é utilizando senhas fortes e únicas para cada uma de suas contas. Senhas fracas e repetidas são vulneráveis a ataques de força bruta e comprometimento em vazamentos de dados. Para criar uma senha forte, utilize uma combinação de letras maiúsculas e minúsculas, números e caracteres especiais. Evite usar informações pessoais que podem ser facilmente descobertas. Para gerenciar várias senhas complexas e únicas, considere o uso de um gerenciador de senhas e realize atualizações periódicas.</p>
+
+<h3>Dica 2: ative a autenticação em duas etapas (MFA)</h3>
+
+<p>A autenticação em duas etapas, também conhecida como autenticação multifator (MFA), é uma camada adicional de segurança que requer dois métodos de verificação para acessar uma conta. Ativar a autenticação em duas etapas é um processo simples, disponível na maioria dos serviços online (e-mails, redes sociais e plataformas financeiras), e oferece uma defesa robusta contra a maioria das ameaças cibernéticas.</p>
+
+<h3>Dica 3: mantenha seus dispositivos e softwares atualizados</h3>
+
+<p>Manter seus dispositivos atualizados é crucial para garantir a <strong>segurança da informação</strong>. Fabricantes de software lançam atualizações de segurança regularmente para corrigir vulnerabilidades descobertas. Ignorar essas atualizações pode deixar seus dispositivos expostos a ataques. Configure atualizações automáticas ou verifique e instale-as imediatamente em todos os dispositivos, incluindo computadores, smartphones, tablets e roteadores.</p>
+
+<p><strong>Ponto de alerta:</strong> a LibreCode destaca que softwares proprietários das Big Techs muitas vezes não oferecem soberania tecnológica total, tornando o cliente dependente das atualizações do fornecedor para corrigir falhas críticas. Com o desenvolvimento customizado da LibreCode, é possível ter controle total e previsibilidade nessas correções.</p>
+
+<h3>Dica 4: tenha cautela máxima com redes Wi-Fi públicas</h3>
+
+<p>Redes Wi-Fi públicas são convenientes, mas representam um risco considerável para a <strong>segurança dos dados</strong> corporativos. Para proteger seus dados ao usar redes Wi-Fi públicas, evite realizar atividades sensíveis. Se precisar acessar informações corporativas, utilize uma conexão VPN (<em>Virtual Private Network</em>), que criptografa sua conexão e torna mais difícil para hackers interceptar seus dados.</p>
+
+<h3>Dica 5: faça backup dos seus dados regularmente</h3>
+
+<p>Realizar backups regulares dos seus dados é uma prática essencial para garantir que você não perca informações importantes. Um backup é uma cópia armazenada em um local separado, utilizada para restaurar informações em caso de perda.</p>
+
+<p><strong>A solução LibreCode:</strong> muitas empresas fazem backup em nuvens proprietárias, como Google Drive ou Microsoft 365, comprometendo a privacidade dos dados devido ao <em>CLOUD Act</em> americano. A LibreCode oferece serviços de consultoria em segurança da informação para implementar soluções de <strong>Hospedagem Própria</strong> (<em>Self-Hosted</em>), como o <a href="https://librecode.coop/nextcloud/">Nextcloud</a>, garantindo infraestrutura brasileira com controle e soberania total sobre seus dados e servidores de backup.</p>
+
+<h3>Dica 6: eduque-se sobre phishing e fraudes online corporativas</h3>
+
+<p>Phishing e fraudes online são técnicas de engenharia social comuns utilizadas por cibercriminosos para enganar os usuários e roubar informações sensíveis corporativas. Identificar e evitar essas tentativas requer atenção aos detalhes, como verificar a autenticidade do remetente e desconfiar de solicitações urgentes.</p>
+
+<p><strong>Capacitação profissional:</strong> a educação contínua sobre essas práticas é fundamental para manter seus dados seguros. A LibreCode, além de serviços técnicos, ministra palestras, workshops e treinamentos técnicos e empresariais focados em promover uma cultura de conscientização rigorosa entre os colaboradores.</p>
+
+<h3>Dica 7: utilize software de segurança confiável e auditável</h3>
+
+<p>Utilizar software de segurança confiável é uma defesa essencial contra ameaças cibernéticas. Antivírus, firewalls e programas de segurança abrangentes podem detectar, bloquear e remover malware.</p>
+
+<p><strong>O diferencial do software livre:</strong> soluções de segurança baseadas em software livre são mais transparentes e auditáveis, pois qualquer especialista pode inspecionar o código-fonte em busca de vulnerabilidades. A LibreCode é especialista em implementar soluções de segurança de código aberto que evitam a dependência de fornecedores Big Techs e garantem controle total para auditorias independentes.</p>
+
+<h2>Consultoria em Segurança da Informação e adequação à LGPD: como a LibreCode pode ajudar</h2>
+
+<p>A proteção dos seus dados é uma responsabilidade contínua que requer uma abordagem multifacetada. A LibreCode destaca-se no mercado ao oferecer diferenciais que soluções genéricas e proprietárias não conseguem entregar:</p>
+
+<h3>Especialistas em desenvolvimento de software livre</h3>
+
+<p>Diferente das Big Techs (Google, Microsoft), a LibreCode é uma cooperativa digital de especialistas que promove acesso aberto ao conhecimento e colaboração. Nós não apenas instalamos softwares; nós temos expertise para auditar, customizar e estender o código-fonte para garantir que suas necessidades específicas de segurança sejam atendidas.</p>
+
+<h3>Consultoria completa em privacidade e segurança da informação</h3>
+
+<p>Sua empresa precisa de um diagnóstico profundo ou de uma implementação completa? A LibreCode fornece:</p>
+
+<ul>
+<li><strong>Consultoria em Segurança da Informação:</strong> auditorias de TI, pentests e governança de dados soberanos.</li>
+<li><strong>Adequação à LGPD:</strong> consultoria e implementação técnica para conformidade legal brasileira e <a href="https://gdpr.eu/what-is-gdpr/">GDPR</a> (<em>General Data Protection Regulation</em> ou Regulamento Geral sobre a Proteção de Dados).</li>
+<li><strong>Hospedagem Própria (Soberana):</strong> armazenamento em nuvem soberana Nextcloud com criptografia, controle de acesso granular e soberania total.</li>
+<li><strong>Treinamentos Técnicos e Empresariais:</strong> capacitação contínua para suas equipes de TI, jurídico, PMEs e gestores públicos sobre as melhores práticas de proteção de dados.</li>
+</ul>
+
+<h3>Desenvolvimento de soluções customizadas sob demanda</h3>
+
+<p>Sua organização tem desafios operacionais únicos? A LibreCode não fornece “um software de prateleira”. Nós desenvolvemos soluções tecnológicas customizadas sob demanda (sites e sistemas), adaptando cada funcionalidade ao que sua operação realmente precisa, garantindo privacidade desde o início (<em>Privacy by Design</em>) e independência tecnológica.</p>
+
+<h2>Conclusão: fortaleça sua TI com a autoridade da LibreCode</h2>
+
+<p>Ao seguir as dicas acima e adotar uma mentalidade proativa corporativa, você pode proteger suas informações contra as inúmeras ameaças digitais que existem hoje. Contudo, para implementações complexas que exijam conformidade legal rigorosa com a LGPD e soberania tecnológica total, o suporte especializado de uma consultoria em segurança da informação é indispensável.</p>
+
+<p>A LibreCode oferece soluções acessíveis, colaborativas e cooperativistas que colocam os clientes no controle total da tecnologia, simplificando processos e garantindo conexões significativas e seguras.</p>
+
+<p><strong>Sua organização está segura?</strong> Não deixe a segurança da informação para depois. Entre em contato com a LibreCode para contratar nossa consultoria em segurança da informação e LGPD ou para desenvolver a solução customizada que sua empresa precisa.</p>
+
+<p><a href="https://librecode.coop/#contact">Fale com nossos especialistas</a></p>
+        </div>
+
+                    <section id="blog-author" class="lc-author" data-reveal="up">
+                                    <img class="lc-author__avatar" src="/site-preview/pr-preview/pr-426/assets/images/logo/librecode_author.jpg" alt="LibreCode">
+                                <div class="lc-author__body">
+                    <p class="lc-author__kicker">Escrito por</p>
+                    <h2 class="lc-author__name">LibreCode</h2>
+                    <p class="lc-author__bio">We are a digital cooperative of experts in free software development</p>
+                                    </div>
+            </section>
+            </article>
+
+            <section class="lc-more lc-section--ink">
+            <div class="lc-shell">
+                <div class="lc-head" data-reveal="up">
+                    <p class="lc-eyebrow">Continue lendo</p>
+                    <h2>Mais do nosso blog</h2>
+                </div>
+
+                <div class="lc-journal__grid lc-journal__grid--ink" data-reveal="stagger">
+                                            <article class="lc-post-card lc-post-card--ink">
+                            <a class="lc-post-card__media" href="/site-preview/pr-preview/pr-426/posts/alternativa-ao-microsoft-365-nuvem-privada" tabindex="-1" aria-hidden="true">
+                                <img src="/site-preview/pr-preview/pr-426/assets/images/posts/alternativa-ao-microsoft-365-nuvem-privada/alternativa-microsoft-365-nuvem-privada-librecode.webp" alt="" loading="lazy">
+                            </a>
+                            <div class="lc-post-card__body">
+                                <time class="lc-post-card__date" datetime="2026-11-24">24 de novembro de 2026</time>
+                                <h3 class="lc-post-card__title">
+                                    <a href="/site-preview/pr-preview/pr-426/posts/alternativa-ao-microsoft-365-nuvem-privada">Alternativa ao Microsoft 365: como manter sua empresa operando sem depender de um único fornecedor</a>
+                                </h3>
+                                <span class="lc-post-card__read">Ler artigo <span aria-hidden="true">→</span></span>
+                            </div>
+                        </article>
+                                            <article class="lc-post-card lc-post-card--ink">
+                            <a class="lc-post-card__media" href="/site-preview/pr-preview/pr-426/posts/o-que-e-assinatura-digital-tipos-vantagens-e-como-obter" tabindex="-1" aria-hidden="true">
+                                <img src="/site-preview/pr-preview/pr-426/assets/images/posts/o-que-e-uma-assinatura-digital/cover.jpg" alt="" loading="lazy">
+                            </a>
+                            <div class="lc-post-card__body">
+                                <time class="lc-post-card__date" datetime="2025-02-18">18 de fevereiro de 2025</time>
+                                <h3 class="lc-post-card__title">
+                                    <a href="/site-preview/pr-preview/pr-426/posts/o-que-e-assinatura-digital-tipos-vantagens-e-como-obter">O que é Assinatura Digital? Tipos, vantagens e como obter?</a>
+                                </h3>
+                                <span class="lc-post-card__read">Ler artigo <span aria-hidden="true">→</span></span>
+                            </div>
+                        </article>
+                                            <article class="lc-post-card lc-post-card--ink">
+                            <a class="lc-post-card__media" href="/site-preview/pr-preview/pr-426/posts/cooperativismo-e-tecnologia-a-uniao-que-transforma" tabindex="-1" aria-hidden="true">
+                                <img src="/site-preview/pr-preview/pr-426/assets/images/posts/cooperativismo-e-tecnologia/cover.jpg" alt="" loading="lazy">
+                            </a>
+                            <div class="lc-post-card__body">
+                                <time class="lc-post-card__date" datetime="2024-10-09">9 de outubro de 2024</time>
+                                <h3 class="lc-post-card__title">
+                                    <a href="/site-preview/pr-preview/pr-426/posts/cooperativismo-e-tecnologia-a-uniao-que-transforma">Cooperativismo e Tecnologia - A união que transforma!</a>
+                                </h3>
+                                <span class="lc-post-card__read">Ler artigo <span aria-hidden="true">→</span></span>
+                            </div>
+                        </article>
+                                    </div>
+            </div>
+        </section>
+    </main>
+    <footer id="footer">
+    <div class="footer-top">
+        <div class="lc-footer">
+            <div class="lc-footer__grid">
+
+                <div class="lc-footer__brand">
+                    <img src="/site-preview/pr-preview/pr-426/assets/images/logo/librecode.png" alt="LibreCode">
+                    <p>Cooperativa digital de especialistas em desenvolvimento de software livre. Tecnologia com transparência e liberdade.</p>
+                    <div class="social-links">
+                        <a href="https://t.me/LibreCodeCoop" class="telegram" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa fa-telegram"></i></a>
+                        <a href="https://www.facebook.com/librecodecoop/" class="facebook" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/librecodecoop/" class="instagram" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+                        <a href="https://github.com/librecodecoop" class="github" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa fa-github"></i></a>
+                        <a href="https://www.linkedin.com/company/librecode/" class="linkedin" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="lc-footer__col">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="/site-preview/pr-preview/pr-426/#about">Quem somos</a></li>
+                        <li><a href="/site-preview/pr-preview/pr-426/#why-us">Soluções</a></li>
+                        <li><a href="/site-preview/pr-preview/pr-426/#clients">Clientes</a></li>
+                        <li><a href="/site-preview/pr-preview/pr-426/#apoie">Apoie</a></li>
+                        <li><a href="/site-preview/pr-preview/pr-426/posts">Blog</a></li>
+                        <li><a href="/site-preview/pr-preview/pr-426/jobs">Coopere Conosco</a></li>
+                        <li><a href="/site-preview/pr-preview/pr-426/brand">Marca e pronúncia</a></li>
+                    </ul>
+                </div>
+
+                <div class="lc-footer__col">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li><a href="tel:+552120422073">+55 (21) 2042-2073</a></li>
+                        <li><a href="mailto:contato@librecode.coop">contato@librecode.coop</a></li>
+                        <li><a href="/site-preview/pr-preview/pr-426/#contact">Fale conosco</a></li>
+                    </ul>
+                    <div class="lc-footer__coop" style="margin-top:26px">
+                        <a href="https://www.somos.coop.br/" target="_blank" rel="noopener" aria-label="Somos Coop">
+                            <img src="/site-preview/pr-preview/pr-426/assets/images/logo/somoscoop-horizontal-light.png" alt="Somos Coop">
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="lc-footer__bottom">
+                <div class="copyright">
+                    &copy; 2026 <strong>LibreCode</strong> — Todos os direitos reservados
+                </div>
+                <div class="credits">
+                    Feito com software livre em <a href="https://www.somos.coop.br/" target="_blank" rel="noopener">cooperação</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+  <!-- JavaScript Libraries -->
+  <script src="/site-preview/pr-preview/pr-426/assets/build/js/main.js?id=29ba7fa164f365e1bafc9783659a8b10" type="text/javascript"></script>
+  
+  <script type="module" src="/site-preview/pr-preview/pr-426/assets/build/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="/site-preview/pr-preview/pr-426/assets/build/ionicons/ionicons.js"></script>
+
+  <!-- Must load after the bundle above, which exposes the GSAP globals it uses -->
+  <script src="/site-preview/pr-preview/pr-426/assets/js/librecode-motion.js"></script>
+<script>
+  var lightbox = GLightbox();
+  var lightboxDescription = GLightbox({ selector: '.glightbox2' });
+  var lightboxVideo = GLightbox({ selector: '.glightbox3' });
+  var lightboxInlineIframe = GLightbox({ selector: '.glightbox4' });
+</script>
+
+    
+        <!-- Chatwoot widget -->
+    <script>
+      (function (documentRef, scriptTagName) {
+        var chatwootBaseUrl = "https://chatwoot.librecode.coop";
+        var chatwootScript = documentRef.createElement(scriptTagName);
+        var firstScriptTag = documentRef.getElementsByTagName(scriptTagName)[0];
+        chatwootScript.src = chatwootBaseUrl + "/packs/js/sdk.js";
+        chatwootScript.async = true;
+        firstScriptTag.parentNode.insertBefore(chatwootScript, firstScriptTag);
+        chatwootScript.onload = function () {
+          window.chatwootSDK.run({
+            websiteToken: '1FWLmSUAXnZd8qhUB5rsPCdq',
+            baseUrl: chatwootBaseUrl
+          });
+        };
+      })(document, "script");
+    </script>
+    </body>
+</html>
